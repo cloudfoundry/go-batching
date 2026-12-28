@@ -3,7 +3,7 @@ module code.cloudfoundry.org/go-batching
 go 1.26.7
 
 require (
-	github.com/onsi/ginkgo/v2 v2.40.1
+	github.com/onsi/ginkgo/v2 v2.40.2
 	github.com/onsi/gomega v1.47.2
 )
 
